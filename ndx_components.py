@@ -1,5 +1,5 @@
 # Nasdaq-100 Constituents (Auto-Updated)
-# Updated: 2026-11-30 02:19:42
+# Updated: 2026-12-01 09:38:59
 # Source: Nasdaq API + Schwab Official Top 20 + Estimates
 #
 STOCKS = [
@@ -22,7 +22,7 @@ STOCKS = [
     ("PANW", "Palo Alto Networks, Inc.", "Technology", 1.42),
     ("INTC", "Intel Corporation", "Technology", 1.40),
     ("AMGN", "Amgen Inc.", "Health Care", 1.24),
-    ("AMAT", "Applied Materials, Inc.", "Technology", 1.21),
+    ("NFLX", "Netflix, Inc.", "Communication Services", 1.21),
     ("SHOP", "Shopify Inc. Class A Subordinate Voting Shares", "Consumer Discretionary", 1.16),
     ("QCOM", "QUALCOMM Incorporated", "Technology", 1.06),
     ("TXN", "Texas Instruments Incorporated", "Technology", 0.96),
@@ -101,12 +101,12 @@ STOCKS = [
     ("GEHC", "GE HealthCare Technologies Inc.", "Health Care", 0.08),
     ("ALNY", "Alnylam Pharmaceuticals, Inc.", "Health Care", 0.07),
     ("CPRT", "Copart, Inc. (DE)", "Industrials", 0.05),
+    ("AMAT", "Applied Materials, Inc.", "Technology", 0.01),
     ("LRCX", "Lam Research Corporation", "Technology", 0.01),
-    ("NFLX", "Netflix, Inc.", "Communication Services", 0.01),
     ("MRNA", "Moderna, Inc.", "Unknown", 0.01),
 ]
 
 SECTORS = sorted(set(s[2] for s in STOCKS))
 
-LAST_UPDATE = "2026-11-30 02:19:42"
+LAST_UPDATE = "2026-12-01 09:38:59"
 DATA_SOURCE = "Nasdaq + Schwab"
