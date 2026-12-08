@@ -1,36 +1,36 @@
 # Nasdaq-100 Constituents (Auto-Updated)
-# Updated: 2026-12-07 02:09:49
+# Updated: 2026-12-08 06:56:15
 # Source: Nasdaq API + Schwab Official Top 20 + Estimates
 #
 STOCKS = [
-    ("AAPL", "Apple Inc.", "Technology", 8.72),
-    ("NVDA", "NVIDIA Corporation", "Technology", 6.17),
-    ("MSFT", "Microsoft Corporation", "Technology", 5.97),
-    ("AMZN", "Amazon.com, Inc.", "Consumer Discretionary", 4.78),
-    ("MU", "Micron Technology, Inc.", "Technology", 3.79),
-    ("TSLA", "Tesla, Inc.", "Consumer Discretionary", 3.77),
-    ("AMD", "Advanced Micro Devices, Inc.", "Technology", 3.49),
-    ("META", "Meta Platforms, Inc. Class A", "Communication Services", 3.24),
-    ("GOOGL", "Alphabet Inc. Class A", "Communication Services", 2.88),
-    ("WMT", "Walmart Inc.", "Consumer Staples", 2.87),
-    ("SPCX", "Space Exploration Technologies Corp. Class A", "Industrials", 2.79),
+    ("AAPL", "Apple Inc.", "Technology", 8.54),
+    ("NVDA", "NVIDIA Corporation", "Technology", 6.07),
+    ("MSFT", "Microsoft Corporation", "Technology", 5.80),
+    ("AMZN", "Amazon.com, Inc.", "Consumer Discretionary", 4.67),
+    ("MU", "Micron Technology, Inc.", "Technology", 3.97),
+    ("TSLA", "Tesla, Inc.", "Consumer Discretionary", 3.74),
+    ("AMD", "Advanced Micro Devices, Inc.", "Technology", 3.70),
+    ("META", "Meta Platforms, Inc. Class A", "Communication Services", 3.12),
+    ("GOOGL", "Alphabet Inc. Class A", "Communication Services", 2.86),
+    ("WMT", "Walmart Inc.", "Consumer Staples", 2.83),
+    ("SPCX", "Space Exploration Technologies Corp. Class A", "Industrials", 2.74),
     ("AVGO", "Broadcom Inc.", "Technology", 2.73),
-    ("GOOG", "Alphabet Inc. Class C", "Communication Services", 2.69),
-    ("COST", "Costco Wholesale Corporation", "Consumer Staples", 2.25),
-    ("PLTR", "Palantir Technologies Inc. Class A", "Technology", 1.97),
-    ("CSCO", "Cisco Systems, Inc. Common Stock (DE)", "Technology", 1.86),
-    ("PANW", "Palo Alto Networks, Inc.", "Technology", 1.53),
-    ("INTC", "Intel Corporation", "Technology", 1.48),
-    ("AMAT", "Applied Materials, Inc.", "Technology", 1.22),
-    ("AMGN", "Amgen Inc.", "Health Care", 1.21),
+    ("GOOG", "Alphabet Inc. Class C", "Communication Services", 2.66),
+    ("COST", "Costco Wholesale Corporation", "Consumer Staples", 2.24),
+    ("CSCO", "Cisco Systems, Inc. Common Stock (DE)", "Technology", 1.98),
+    ("PLTR", "Palantir Technologies Inc. Class A", "Technology", 1.93),
+    ("PANW", "Palo Alto Networks, Inc.", "Technology", 1.74),
+    ("INTC", "Intel Corporation", "Technology", 1.53),
+    ("CRWD", "CrowdStrike Holdings, Inc. Class A", "Technology", 1.28),
+    ("AMAT", "Applied Materials, Inc.", "Technology", 1.26),
     ("SHOP", "Shopify Inc. Class A Subordinate Voting Shares", "Consumer Discretionary", 1.16),
     ("QCOM", "QUALCOMM Incorporated", "Technology", 1.06),
     ("TXN", "Texas Instruments Incorporated", "Technology", 0.96),
     ("ASML", "ASML Holding N.V. New York Registry Shares", "Technology", 0.93),
-    ("ADBE", "Adobe Inc.", "Technology", 0.90),
-    ("KLAC", "KLA Corporation", "Technology", 0.88),
-    ("INTU", "Intuit Inc.", "Technology", 0.85),
-    ("APP", "Applovin Corporation Class A", "Technology", 0.82),
+    ("ADBE", "Adobe Inc.", "Technology", 0.91),
+    ("KLAC", "KLA Corporation", "Technology", 0.89),
+    ("INTU", "Intuit Inc.", "Technology", 0.86),
+    ("APP", "Applovin Corporation Class A", "Technology", 0.83),
     ("ARM", "Arm Holdings plc American Depositary Shares", "Technology", 0.78),
     ("SBUX", "Starbucks Corporation", "Consumer Discretionary", 0.75),
     ("PDD", "PDD Holdings Inc. American Depositary Shares", "Consumer Discretionary", 0.72),
@@ -41,7 +41,7 @@ STOCKS = [
     ("DASH", "DoorDash, Inc. Class A", "Consumer Discretionary", 0.62),
     ("LIN", "Linde plc Ordinary Shares", "Industrials", 0.62),
     ("MELI", "MercadoLibre, Inc.", "Consumer Discretionary", 0.60),
-    ("CRWD", "CrowdStrike Holdings, Inc. Class A", "Technology", 0.60),
+    ("AMGN", "Amgen Inc.", "Health Care", 0.58),
     ("MAR", "Marriott International Class A", "Consumer Discretionary", 0.58),
     ("STX", "Seagate Technology Holdings PLC Ordinary Shares (Ireland)", "Technology", 0.58),
     ("CSX", "CSX Corporation", "Industrials", 0.56),
@@ -108,5 +108,5 @@ STOCKS = [
 
 SECTORS = sorted(set(s[2] for s in STOCKS))
 
-LAST_UPDATE = "2026-12-07 02:09:49"
+LAST_UPDATE = "2026-12-08 06:56:15"
 DATA_SOURCE = "Nasdaq + Schwab"
