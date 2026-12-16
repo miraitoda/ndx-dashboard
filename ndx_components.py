@@ -1,29 +1,29 @@
 # Nasdaq-100 Constituents (Auto-Updated)
-# Updated: 2026-12-15 15:10:10
+# Updated: 2026-12-16 09:22:23
 # Source: Nasdaq API + Schwab Official Top 20 + Estimates
 #
 STOCKS = [
-    ("AAPL", "Apple Inc.", "Technology", 8.62),
-    ("MSFT", "Microsoft Corporation", "Technology", 5.64),
-    ("NVDA", "NVIDIA Corporation", "Technology", 5.29),
-    ("AMZN", "Amazon.com, Inc.", "Consumer Discretionary", 4.85),
-    ("MU", "Micron Technology, Inc.", "Technology", 4.09),
-    ("META", "Meta Platforms, Inc. Class A", "Communication Services", 3.48),
-    ("TSLA", "Tesla, Inc.", "Consumer Discretionary", 3.38),
-    ("AMD", "Advanced Micro Devices, Inc.", "Technology", 3.27),
-    ("SPCX", "Space Exploration Technologies Corp. Class A", "Industrials", 3.09),
-    ("AVGO", "Broadcom Inc.", "Technology", 2.94),
+    ("AAPL", "Apple Inc.", "Technology", 8.67),
+    ("MSFT", "Microsoft Corporation", "Technology", 5.72),
+    ("NVDA", "NVIDIA Corporation", "Technology", 5.38),
+    ("AMZN", "Amazon.com, Inc.", "Consumer Discretionary", 4.76),
+    ("MU", "Micron Technology, Inc.", "Technology", 4.13),
+    ("META", "Meta Platforms, Inc. Class A", "Communication Services", 3.58),
+    ("AMD", "Advanced Micro Devices, Inc.", "Technology", 3.32),
+    ("TSLA", "Tesla, Inc.", "Consumer Discretionary", 3.21),
+    ("SPCX", "Space Exploration Technologies Corp. Class A", "Industrials", 3.00),
     ("WMT", "Walmart Inc.", "Consumer Staples", 2.92),
-    ("GOOGL", "Alphabet Inc. Class A", "Communication Services", 2.78),
-    ("GOOG", "Alphabet Inc. Class C", "Communication Services", 2.58),
-    ("CSCO", "Cisco Systems, Inc. Common Stock (DE)", "Technology", 2.30),
+    ("AVGO", "Broadcom Inc.", "Technology", 2.92),
+    ("GOOGL", "Alphabet Inc. Class A", "Communication Services", 2.76),
+    ("GOOG", "Alphabet Inc. Class C", "Communication Services", 2.56),
     ("COST", "Costco Wholesale Corporation", "Consumer Staples", 2.25),
-    ("PLTR", "Palantir Technologies Inc. Class A", "Technology", 1.98),
-    ("PANW", "Palo Alto Networks, Inc.", "Technology", 1.72),
-    ("INTC", "Intel Corporation", "Technology", 1.34),
-    ("AMGN", "Amgen Inc.", "Health Care", 1.26),
-    ("NFLX", "Netflix, Inc.", "Communication Services", 1.21),
-    ("SHOP", "Shopify Inc. Class A Subordinate Voting Shares", "Consumer Discretionary", 1.17),
+    ("CSCO", "Cisco Systems, Inc. Common Stock (DE)", "Technology", 2.24),
+    ("PLTR", "Palantir Technologies Inc. Class A", "Technology", 2.00),
+    ("PANW", "Palo Alto Networks, Inc.", "Technology", 1.73),
+    ("INTC", "Intel Corporation", "Technology", 1.39),
+    ("NFLX", "Netflix, Inc.", "Communication Services", 1.25),
+    ("AMGN", "Amgen Inc.", "Health Care", 1.23),
+    ("SHOP", "Shopify Inc. Class A Subordinate Voting Shares", "Consumer Discretionary", 1.16),
     ("QCOM", "QUALCOMM Incorporated", "Technology", 1.06),
     ("TXN", "Texas Instruments Incorporated", "Technology", 0.96),
     ("ASML", "ASML Holding N.V. New York Registry Shares", "Technology", 0.93),
@@ -66,8 +66,8 @@ STOCKS = [
     ("HON", "Honeywell International Inc.", "Industrials", 0.42),
     ("ORLY", "O'Reilly Automotive, Inc.", "Consumer Discretionary", 0.41),
     ("ISRG", "Intuitive Surgical, Inc.", "Health Care", 0.41),
-    ("VRTX", "Vertex Pharmaceuticals Incorporated", "Health Care", 0.39),
-    ("MPWR", "Monolithic Power Systems, Inc.", "Technology", 0.39),
+    ("VRTX", "Vertex Pharmaceuticals Incorporated", "Health Care", 0.38),
+    ("MPWR", "Monolithic Power Systems, Inc.", "Technology", 0.38),
     ("PCAR", "PACCAR Inc.", "Industrials", 0.37),
     ("AEP", "American Electric Power Company, Inc.", "Utilities", 0.36),
     ("FTNT", "Fortinet, Inc.", "Technology", 0.36),
@@ -108,5 +108,5 @@ STOCKS = [
 
 SECTORS = sorted(set(s[2] for s in STOCKS))
 
-LAST_UPDATE = "2026-12-15 15:10:10"
+LAST_UPDATE = "2026-12-16 09:22:23"
 DATA_SOURCE = "Nasdaq + Schwab"
